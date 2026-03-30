@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KŌHI — Specialty Coffee</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">KŌ<span>HI</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Galeri</a></li>
+    <li><a href="#cta">Kontak</a></li>
+  </ul>
+  <button class="nav-btn">Pesan Sekarang</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="shape s1"></div>
+  <div class="shape s2"></div>
+  <div class="shape s3"></div>
+  <div class="shape s4"></div>
+  <div class="shape s5"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Ulansa Coffee & Dining
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">Rasa yang</span>
+      <span class="line2">Tak Terlupakan</span>
+    </h1>
+    <p class="hero-sub">
+      Setiap cangkir adalah perjalanan — dari biji pilihan terbaik, diseduh penuh ketelitian, untuk momen yang benar-benar berharga.
+    </p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-fill">Jelajahi Menu →</a>
+      <button class="btn-ghost" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Cerita Kami</button>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Gulir</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee">
+    <span>Specialty Coffee</span><span class="dot">✦</span>
+    <span>Single Origin</span><span class="dot">✦</span>
+    <span>Manual Brew</span><span class="dot">✦</span>
+    <span>Fresh Roasted</span><span class="dot">✦</span>
+    <span>Artisan Pastry</span><span class="dot">✦</span>
+    <span>Cold Brew</span><span class="dot">✦</span>
+    <span>Specialty Coffee</span><span class="dot">✦</span>
+    <span>Single Origin</span><span class="dot">✦</span>
+    <span>Manual Brew</span><span class="dot">✦</span>
+    <span>Fresh Roasted</span><span class="dot">✦</span>
+    <span>Artisan Pastry</span><span class="dot">✦</span>
+    <span>Cold Brew</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-imgs reveal">
+    <img src="/assets/img/kopi1.jpg" alt="Interior" class="about-img-main">
+    <img src="/assets/img/kopi2.jpg" alt="Barista" class="about-img-sm">
+    <div class="about-badge">
+      <div class="about-badge-num">6+</div>
+      <div class="about-badge-label">Tahun Pengalaman</div>
+    </div>
+  </div>
+  <div class="reveal reveal-delay-1">
+    <div class="section-tag">Tentang Kami</div>
+    <h2 class="section-title">Dedikasi untuk secangkir kopi yang sempurna.</h2>
+    <p class="section-desc">KŌHI lahir dari kecintaan mendalam terhadap kopi. Kami percaya setiap biji memiliki cerita — dan tugas kami adalah menyampaikannya dengan indah ke dalam cangkirmu.</p>
+    <p class="section-desc" style="margin-top:1rem;">Biji kami dipilih langsung dari petani lokal Toraja, Flores, dan Aceh. Disangrai segar setiap minggu, diseduh oleh barista bersertifikat.</p>
+    <div class="about-stats">
+      <div class="stat-box"><div class="stat-num">50+</div><div class="stat-lbl">Varian kopi</div></div>
+      <div class="stat-box"><div class="stat-num">12K+</div><div class="stat-lbl">Pelanggan setia</div></div>
+      <div class="stat-box"><div class="stat-num">8</div><div class="stat-lbl">Barista tersertifikasi</div></div>
+      <div class="stat-box"><div class="stat-num">3</div><div class="stat-lbl">Penghargaan nasional</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="menu-header reveal">
+    <div>
+      <div class="section-tag">Menu Kami</div>
+      <h2 class="section-title">Pilihan untuk setiap selera.</h2>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab active" onclick="filterMenu(this,'all')">Semua</button>
+      <button class="tab" onclick="filterMenu(this,'hot')">Hot</button>
+      <button class="tab" onclick="filterMenu(this,'cold')">Cold</button>
+      <button class="tab" onclick="filterMenu(this,'food')">Makanan</button>
+    </div>
+  </div>
+  <div class="menu-grid reveal reveal-delay-1" id="menu-grid">
+    <div class="menu-card" data-cat="hot">
+      <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=80" alt="Espresso" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Signature</div>
+        <div class="menu-name">Black Ritual Espresso</div>
+        <div class="menu-desc">Double shot dari biji Toraja, crema tebal, bold dan kaya rasa.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 32.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="hot">
+      <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=600&q=80" alt="Latte" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Populer</div>
+        <div class="menu-name">Amber Latte</div>
+        <div class="menu-desc">Espresso lembut, susu steamed, dan karamel cinnamon buatan sendiri.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 45.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="cold">
+      <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Cold Brew" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Best Seller</div>
+        <div class="menu-name">Midnight Cold Brew</div>
+        <div class="menu-desc">Diseduh 18 jam, smooth, sedikit cokelat, sangat menyegarkan.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 42.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="hot">
+      <div class="menu-img-wrap"><img src="/assets/img/matcha.jpg" alt="Matcha" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Non-Coffee</div>
+        <div class="menu-name">Kyoto Matcha Latte</div>
+        <div class="menu-desc">Matcha ceremonial grade, susu oat, sentuhan madu segar.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 48.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="food">
+      <div class="menu-img-wrap"><img src="/assets/img/crosiant.jpg" alt="Croissant" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Pastry</div>
+        <div class="menu-name">Butter Croissant</div>
+        <div class="menu-desc">Dipanggang segar pagi hari, renyah di luar, lembut dan harum di dalam.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 35.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="cold">
+      <div class="menu-img-wrap"><img src="/assets/img/lemontea.jpg" alt="Pour Over" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Manual Brew</div>
+        <div class="menu-name">Lemon Tea</div>
+        <div class="menu-desc">V60 single origin Flores, floral, berry, dan sedikit citrus yang elegan.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 55.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="food">
+      <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=600&q=80" alt="Avo Toast" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Makanan</div>
+        <div class="menu-name">Avo Toast & Egg</div>
+        <div class="menu-desc">Sourdough, alpukat creamy, telur poach, flaky salt, dan olive oil.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 62.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+    <div class="menu-card" data-cat="cold">
+      <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Iced Caramel" class="menu-img"></div>
+      <div class="menu-body">
+        <div class="menu-tag">Favorit</div>
+        <div class="menu-name">Iced Caramel Macchiato</div>
+        <div class="menu-desc">Espresso, susu dingin, vanilla foam, dan drizzle karamel artisan.</div>
+        <div class="menu-foot"><div class="menu-price">Rp 50.000</div><button class="menu-add">+</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="whyus" id="whyus">
+  <div class="whyus-inner">
+    <div class="section-tag" style="justify-content:center;">Mengapa KŌHI</div>
+    <h2 class="section-title reveal" style="text-align:center;">Lebih dari sekadar kopi.</h2>
+    <p class="section-desc reveal reveal-delay-1" style="margin:0 auto;text-align:center;">Kami menciptakan ruang di mana setiap detail dirancang untuk menyempurnakan momenmu.</p>
+    <div class="exp-grid">
+      <div class="exp-card reveal reveal-delay-1">
+        <div class="exp-icon">☕</div>
+        <div class="exp-title">Biji Single Origin</div>
+        <div class="exp-desc">Langsung dari petani terpercaya di Toraja, Flores, dan Gayo. Selalu segar, selalu berkualitas.</div>
+      </div>
+      <div class="exp-card reveal reveal-delay-2">
+        <div class="exp-icon">🌿</div>
+        <div class="exp-title">Ramah Lingkungan</div>
+        <div class="exp-desc">Kemasan biodegradable, sedotan bambu, dan program recycle ampas kopi kami untuk pertanian lokal.</div>
+      </div>
+      <div class="exp-card reveal reveal-delay-3">
+        <div class="exp-icon">🎓</div>
+        <div class="exp-title">Barista Tersertifikasi</div>
+        <div class="exp-desc">Tim kami bersertifikat SCA. Setiap seduhan melewati standar internasional specialty coffee.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-tag reveal">Galeri</div>
+  <h2 class="section-title reveal reveal-delay-1">Atmosfer yang hangat,<br>ruang yang menginspirasi.</h2>
+  <div class="gallery-grid reveal reveal-delay-2">
+    <div class="gallery-item gi1"><img src="/assets/img/galeri1.jpg" alt="Ambience"></div>
+    <div class="gallery-item gi2"><img src="/assets/img/galeri2.jpg" alt="Barista"></div>
+    <div class="gallery-item gi3"><img src="/assets/img/galeri3.jpg" alt="Coffee art"></div>
+    <div class="gallery-item gi4"><img src="/assets/img/galeri4.jpg" alt="Beans"></div>
+    <div class="gallery-item gi5"><img src="/assets/img/hero.jpg" alt="Table"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="cta">
+  <div class="cta-shape1"></div>
+  <div class="cta-shape2"></div>
+  <div class="cta-inner reveal">
+    <div class="section-tag" style="color:rgba(255,255,255,0.7);justify-content:center;">
+      <span style="background:rgba(255,255,255,0.5);"></span>Kunjungi Kami
+    </div>
+    <h2 class="section-title">Kami menunggu<br><em style="font-style:italic;">kehadiranmu.</em></h2>
+    <p class="cta-desc">Buka setiap hari pukul 07.00 – 22.00.<br>J511, Jl. Puncak Borobudur, Mojolangu, Lowokwaru, Malang City, East Java</p>
+    <div class="cta-actions">
+      <button class="btn-white">Reservasi Meja</button>
+      <button class="btn-outline-white">Lihat Lokasi →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">KŌ<span>HI</span></div>
+  <ul class="footer-links">
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">Tentang</a></li>
+    <li><a href="#">Karier</a></li>
+    <li><a href="#">Instagram</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 KŌHI Specialty Coffee. Semua hak dilindungi.</div>
+</footer>
+
+<script>
+function filterMenu(btn, cat) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.menu-card').forEach(card => {
+    const show = cat === 'all' || card.dataset.cat === cat;
+    card.style.display = show ? '' : 'none';
+    if (show) card.style.animation = 'fadeUp .4s ease both';
+  });
+}
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) t.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+document.querySelectorAll('.menu-add').forEach(btn => {
+  btn.addEventListener('click', function() {
+    this.textContent = '✓';
+    this.style.background = 'var(--orange)';
+    this.style.color = 'var(--white)';
+    setTimeout(() => {
+      this.textContent = '+';
+      this.style.background = '';
+      this.style.color = '';
+    }, 1200);
+  });
+});
+</script>
+</body>
+</html>
